@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1060" width="1680" height="1060" font-family="Inter Tight, Inter, system-ui, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7652"/></marker></defs>
+<rect width="1680" height="1060" fill="#fbfcf9"/>
+<text x="40" y="52" font-size="26" fill="#173b31" font-weight="600" text-anchor="start">Vangardia · sitemap V1 (propunere pentru aprobare)</text>
+<text x="40" y="80" font-size="15" fill="#5d6863" font-weight="400" text-anchor="start">Fiecare pagină are URL propriu. Slug RO / slug EN pregătit. Liniile punctate verzi: CTA-uri care deschid Contact cu intenția preselectată.</text>
+<rect x="690" y="110" width="300" height="92" rx="10" fill="#173b31" stroke="#173b31" stroke-width="1.5"/>
+<text x="840.0" y="146" font-size="22" fill="#fff" font-weight="600" text-anchor="middle">Acasă</text>
+<text x="840.0" y="172" font-size="14" fill="#d1e1d9" font-weight="400" text-anchor="middle">/  ·  /en/</text>
+<text x="840.0" y="192" font-size="12.5" fill="#cfe0d5" font-weight="400" text-anchor="middle">hero · bento 4 domenii · parcurs · 2 intrări</text>
+<path d="M840.0,202 L180.0,270" stroke="#d1e1d9" stroke-width="2" fill="none"/>
+<rect x="30.0" y="270" width="300" height="268" rx="10" fill="#fff" stroke="#d1e1d9" stroke-width="1.5"/>
+<rect x="30.0" y="270" width="300" height="62" rx="10" fill="#1e7652" stroke="#1e7652" stroke-width="1.5"/>
+<rect x="30.0" y="320" width="300" height="12" fill="#1e7652"/>
+<text x="48.0" y="300" font-size="20" fill="#fff" font-weight="600" text-anchor="start">Ce facem</text>
+<text x="48.0" y="320" font-size="12.5" fill="#d1e1d9" font-weight="400" text-anchor="start">/ce-facem/  ·  /en/what-we-do/</text>
+<text x="48.0" y="362" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Parcurs în 4 etape</text>
+<text x="66.0" y="389" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">ce primești + ce decizi</text>
+<text x="48.0" y="416" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Proiect fără apel deschis</text>
+<text x="48.0" y="443" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Experți, cercetare, transfer</text>
+<text x="48.0" y="470" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Exemplu ilustrativ: livadă</text>
+<text x="48.0" y="497" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Cum începem (3 pași)</text>
+<path d="M840.0,202 L510.0,270" stroke="#d1e1d9" stroke-width="2" fill="none"/>
+<rect x="360.0" y="270" width="300" height="268" rx="10" fill="#fff" stroke="#d1e1d9" stroke-width="1.5"/>
+<rect x="360.0" y="270" width="300" height="62" rx="10" fill="#1e7652" stroke="#1e7652" stroke-width="1.5"/>
+<rect x="360.0" y="320" width="300" height="12" fill="#1e7652"/>
+<text x="378.0" y="300" font-size="20" fill="#fff" font-weight="600" text-anchor="start">Domenii</text>
+<text x="378.0" y="320" font-size="12.5" fill="#d1e1d9" font-weight="400" text-anchor="start">/domenii/  ·  /en/sectors/</text>
+<text x="378.0" y="362" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Sectoare: horticultură, zootehnie,</text>
+<text x="396.0" y="389" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">procesare, energie</text>
+<text x="378.0" y="416" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Pierderi după recoltare</text>
+<text x="378.0" y="443" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Capacitate de procesare</text>
+<text x="378.0" y="470" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Costul apei și energiei</text>
+<text x="378.0" y="497" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Valorificarea subproduselor</text>
+<text x="646.0" y="524" font-size="12" fill="#8a6a00" font-weight="600" text-anchor="end">nivel wireframe</text>
+<path d="M840.0,202 L840.0,270" stroke="#d1e1d9" stroke-width="2" fill="none"/>
+<rect x="690.0" y="270" width="300" height="268" rx="10" fill="#fff" stroke="#1e7652" stroke-width="2.5"/>
+<rect x="690.0" y="270" width="300" height="62" rx="10" fill="#1e7652" stroke="#1e7652" stroke-width="1.5"/>
+<rect x="690.0" y="320" width="300" height="12" fill="#1e7652"/>
+<text x="708.0" y="300" font-size="20" fill="#fff" font-weight="600" text-anchor="start">Certificare</text>
+<text x="708.0" y="320" font-size="12.5" fill="#d1e1d9" font-weight="400" text-anchor="start">/certificare/  ·  /en/certification/</text>
+<text x="708.0" y="362" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  „Mă certific prima dată”</text>
+<text x="708.0" y="389" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  „Am deja un certificat”</text>
+<text x="708.0" y="416" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Traseu: cerință → evaluare →</text>
+<text x="726.0" y="443" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">plan → audit independent</text>
+<text x="708.0" y="470" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Cine face ce · Standarde</text>
+<text x="708.0" y="497" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Întrebări · Ce nu promitem</text>
+<path d="M840.0,202 L1170.0,270" stroke="#d1e1d9" stroke-width="2" fill="none"/>
+<rect x="1020.0" y="270" width="300" height="268" rx="10" fill="#fff" stroke="#d1e1d9" stroke-width="1.5"/>
+<rect x="1020.0" y="270" width="300" height="62" rx="10" fill="#1e7652" stroke="#1e7652" stroke-width="1.5"/>
+<rect x="1020.0" y="320" width="300" height="12" fill="#1e7652"/>
+<text x="1038.0" y="300" font-size="20" fill="#fff" font-weight="600" text-anchor="start">Despre</text>
+<text x="1038.0" y="320" font-size="12.5" fill="#d1e1d9" font-weight="400" text-anchor="start">/despre/  ·  /en/about/</text>
+<text x="1038.0" y="362" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Rolul Vangardia</text>
+<text x="1038.0" y="389" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Cine face ce (roluri)</text>
+<text x="1038.0" y="416" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Forme de colaborare</text>
+<text x="1038.0" y="443" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Echipa (wireframe)</text>
+<text x="1038.0" y="470" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Parteneri (doar cu acord)</text>
+<text x="1038.0" y="497" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Unde lucrăm · date firmă</text>
+<text x="1306.0" y="524" font-size="12" fill="#8a6a00" font-weight="600" text-anchor="end">nivel wireframe</text>
+<path d="M840.0,202 L1500.0,270" stroke="#d1e1d9" stroke-width="2" fill="none"/>
+<rect x="1350.0" y="270" width="300" height="268" rx="10" fill="#fff" stroke="#d1e1d9" stroke-width="1.5"/>
+<rect x="1350.0" y="270" width="300" height="62" rx="10" fill="#173b31" stroke="#173b31" stroke-width="1.5"/>
+<rect x="1350.0" y="320" width="300" height="12" fill="#173b31"/>
+<text x="1368.0" y="300" font-size="20" fill="#fff" font-weight="600" text-anchor="start">Contact</text>
+<text x="1368.0" y="320" font-size="12.5" fill="#d1e1d9" font-weight="400" text-anchor="start">/contact/  ·  /en/contact/</text>
+<text x="1368.0" y="362" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Intenție preselectată:</text>
+<text x="1386.0" y="389" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">proiect · certificare ·</text>
+<text x="1386.0" y="416" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">colaborare · altceva</text>
+<text x="1368.0" y="443" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Nume · firmă · canal · mesaj</text>
+<text x="1368.0" y="470" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  + detalii certificare (opț.)</text>
+<text x="1368.0" y="497" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">•  Stări: validare · eroare · confirmare</text>
+<path d="M220.0,538 C220.0,608 1440.0,608 1440.0,542" stroke="#1e7652" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#ar)"/>
+<path d="M550.0,538 C550.0,620 1470.0,620 1470.0,542" stroke="#1e7652" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#ar)"/>
+<path d="M880.0,538 C880.0,632 1500.0,632 1500.0,542" stroke="#1e7652" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#ar)"/>
+<path d="M1210.0,538 C1210.0,644 1530.0,644 1530.0,542" stroke="#1e7652" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#ar)"/>
+<text x="180.0" y="636" font-size="13.5" fill="#1e7652" font-weight="600" text-anchor="start">„Discută un proiect” → Contact?intentie=proiect&amp;din=…</text>
+<text x="800.0" y="656" font-size="13.5" fill="#1e7652" font-weight="600" text-anchor="start">„Cere o evaluare pentru certificare” → Contact?intentie=certificare&amp;situatie=prima|existent</text>
+<text x="1010" y="140" font-size="13.5" fill="#1e7652" font-weight="600" text-anchor="start">Header pe toate paginile: meniu + CTA „Discută un proiect”</text>
+<text x="30.0" y="698" font-size="17" fill="#173b31" font-weight="600" text-anchor="start">Legături între pagini</text>
+<text x="30.0" y="726" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">Acasă bento → Domenii#problemă   ·   Domenii problemă → Ce facem#etapa-N   ·   Domenii procesare → Certificare</text>
+<text x="30.0" y="750" font-size="14.5" fill="#202724" font-weight="400" text-anchor="start">Acasă card „Cumpărătorul îți cere un standard?” → Certificare   ·   Ce facem exemplu livadă → Contact (subiect=postrecoltare)</text>
+<text x="30.0" y="786" font-size="17" fill="#173b31" font-weight="600" text-anchor="start">Intră în meniu când există material aprobat (nu în V1)</text>
+<rect x="30.0" y="800" width="390.0" height="74" rx="10" fill="#fbfcf9" stroke="#9aa7a0" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="46.0" y="830" font-size="17" fill="#173b31" font-weight="600" text-anchor="start">Proiecte</text>
+<text x="46.0" y="854" font-size="13.5" fill="#5d6863" font-weight="400" text-anchor="start">/proiecte/ · studii de caz, separat de servicii</text>
+<rect x="440.0" y="800" width="390.0" height="74" rx="10" fill="#fbfcf9" stroke="#9aa7a0" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="456.0" y="830" font-size="17" fill="#173b31" font-weight="600" text-anchor="start">Perspective</text>
+<text x="456.0" y="854" font-size="13.5" fill="#5d6863" font-weight="400" text-anchor="start">/perspective/ · analize cu autor și surse</text>
+<rect x="850.0" y="800" width="390.0" height="74" rx="10" fill="#fbfcf9" stroke="#9aa7a0" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="866.0" y="830" font-size="17" fill="#173b31" font-weight="600" text-anchor="start">Parteneriate</text>
+<text x="866.0" y="854" font-size="13.5" fill="#5d6863" font-weight="400" text-anchor="start">pagină proprie când are conținut real</text>
+<rect x="1260.0" y="800" width="390.0" height="74" rx="10" fill="#fbfcf9" stroke="#9aa7a0" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="1276.0" y="830" font-size="17" fill="#173b31" font-weight="600" text-anchor="start">Versiunea EN</text>
+<text x="1276.0" y="854" font-size="13.5" fill="#5d6863" font-weight="400" text-anchor="start">/en/… după aprobarea textelor RO</text>
+<rect x="30.0" y="920" width="1620" height="56" rx="10" fill="#eff4f0" stroke="#d1e1d9" stroke-width="1.5"/>
+<text x="48.0" y="954" font-size="15" fill="#173b31" font-weight="500" text-anchor="start">Footer (toate paginile):  Politica de confidențialitate  ·  Termeni și condiții  ·  Setări cookie-uri  ·  date de contact  ·  pagina 404</text>
+<text x="30.0" y="1020" font-size="13.5" fill="#5d6863" font-weight="400" text-anchor="start">Note interne (galben, doar în prototip): IFS Broker, BRCGS Packaging Materials, GLOBALG.A.P. · fotografii de înlocuit · termene de răspuns de confirmat.</text>
+</svg>
