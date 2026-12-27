@@ -19,3 +19,23 @@ Append-only record of meaningful decisions and why they were made. `/level-up` P
 Keep it terse. Future-you will thank present-you for capturing the *why*, not just the *what*.
 
 ---
+
+## 2026-12-27 — ATLAS Financing Architect: G1 închis tehnic
+
+**Decision:** G1 (validare pe cazuri sintetice) este închis tehnic pe revizia G1-R2. Astra, Ada și Claude au dat verdict comun de ACORD (Notion, plan comun v2.1, §19.12).
+
+**Why:** Două calcule independente au dat aceleași rezultate. Toate cele 2.830 de valori lunare se reconciliază la cent. Cele 4 rectificări sunt documentate, iar originalele au rămas intacte. CT-r3 a trecut controlul documentar. Sursele F01–F10 și F09a au avut a doua lectură. Cumulul necunoscut blochează angajarea în toate cele 7 cazuri afectate. Limite acceptate: independența se sprijină pe declarații și pe ordinea publicării, fără audit al jurnalelor de acces. F04 și F07 au fost citite doar din extrase. Ecranul și PDF-ul nu au fost verificate.
+
+**Alternatives considered:** Menținerea G1 deschis până la auditul jurnalelor de acces. Respins, pentru că exercițiul e sintetic și riscul e scăzut.
+
+**Owner:** Iurie (decizie), Astra (implementare), Claude (control independent).
+
+## 2026-12-27 — ATLAS Financing Architect: G2 aprobat pe cazuri sintetice
+
+**Decision:** Iurie aprobă G2, adică motorul offline, numai pe cazuri sintetice. Astra predă loturi. Claude verifică independent fiecare lot, iar coordonarea se face autonom în Notion (§20) până la închiderea G2. Fără G3, UI, PDF, date reale, publicare sau deploy.
+
+**Why:** G1 este închis. Următorul pas e motorul de calcul, testat pe aceleași dovezi înainte de orice interfață sau dată reală. Coordonarea autonomă reduce implicarea lui Iurie la deciziile care îi aparțin lui.
+
+**Alternatives considered:** Aprobare lot cu lot de către Iurie. Respinsă, pentru că ar fi încetinit ritmul fără beneficiu de control: obiecțiile tehnice se rezolvă între Astra și Claude.
+
+**Owner:** Iurie. Închiderea G2 cere verdict comun Astra și Claude; trecerea la G3 cere aprobarea explicită a lui Iurie.
