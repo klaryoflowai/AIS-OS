@@ -49,3 +49,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Alternatives considered:** Încă o revizie G2 pentru O3 înainte de G3. Respinsă, pentru că O3 se poate rezolva în interfață fără a schimba cifrele.
 
 **Owner:** Iurie (decizie), Claude (G3, design și prototip), Astra (verificare). Trecerea la G4 cere aprobarea explicită a lui Iurie.
+
+## 2026-12-27 — ATLAS Financing Architect: G3 închis
+
+**Decision:** G3 (prototipul local al filei „Arhitectura finanțării” din Cockpit, pe date sintetice) este închis tehnic pe arhiva G3.3 `6625c522…f950804d3`, cu verdict comun Claude (Notion §21.7) și Astra (§21.8). Patch-urile se aplică pe C09 `11b2d2e`. Nimic nu e integrat în SOIA sau publicat. HOLD și exportul blocat rămân active.
+
+**Why:** Au fost trei revizii. G3.2 a rezolvat amestecul de cazuri la comutare, accesul direct la Full, focusul în A4, A4 pe mobil și navigarea. G3.3 a rezolvat A4 tipărit. Verificări: 20/20 PDF-uri reale controlate pagină cu pagină la ambii, 27/27 teste la Astra, 504 rânduri lunare și 42 anuale identice cu motorul, 0 erori și 0 cereri externe.
+
+**Alternatives considered:** Închidere pe G3.2. Respinsă, pentru că PDF-ul tipărit se tăia și nu avea subsol.
+
+**Open:** Înainte de orice publicare trebuie verificat separat pachetul de producție, pentru că datele sintetice rămân în pachetul local de test chiar cu fila ascunsă. Decizii Iurie: integrarea în SOIA, actualizarea Next.js (vulnerabilitate raportată), G4. Astra a deschis G4 (§22) pe un mandat dat în Codex. Participarea lui Claude la G4 așteaptă confirmarea directă a lui Iurie.
+
+**Owner:** Iurie (decizie), Claude (design și prototip), Astra (verificare).
