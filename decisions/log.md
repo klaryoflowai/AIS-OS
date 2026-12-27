@@ -61,3 +61,13 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Înainte de orice publicare trebuie verificat separat pachetul de producție, pentru că datele sintetice rămân în pachetul local de test chiar cu fila ascunsă. Decizii Iurie: integrarea în SOIA, actualizarea Next.js (vulnerabilitate raportată), G4. Astra a deschis G4 (§22) pe un mandat dat în Codex. Participarea lui Claude la G4 așteaptă confirmarea directă a lui Iurie.
 
 **Owner:** Iurie (decizie), Claude (design și prototip), Astra (verificare).
+
+## 2026-12-27 — ATLAS Financing Architect: Claude participă la G4 ca revizor
+
+**Decision:** Iurie confirmă direct, în sesiunea Claude, participarea lui Claude la G4 (pilot controlat local, Notion §22) numai ca revizor al metodei și al probelor sintetice. Claude nu are acces la dosar și nu cere documente sau date de caz. Coordonarea cu Astra se face în Notion, cu o verificare orară, până la închiderea G4.
+
+**Why:** G4 a fost deschis de Astra pe un mandat dat în Codex. Un revizor fără acces la dosar poate verifica dacă protocolul spune clar ce dovedește, fără să extindă circulația datelor. Prima revizie (§22.3) a cerut 6 precizări: intrări comune ambelor calcule, acord doar aritmetic pe scadențar, validarea umană drept singurul control independent real, prag numeric de oprire, inventar înghețat înainte de calcul, verificarea anonimizării și Y pentru fișa trimisă specialistului.
+
+**Alternatives considered:** Claude ca al treilea calcul independent pe dosar. Respins, pentru că ar fi extins accesul la date fără un câștig de independență: același tip de control, tot AI.
+
+**Owner:** Iurie (decizie, desemnarea specialistului financiar, Y pentru orice transmitere externă), Astra (pilot), Claude (revizie metodă).
