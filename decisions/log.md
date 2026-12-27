@@ -39,3 +39,13 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Alternatives considered:** Aprobare lot cu lot de către Iurie. Respinsă, pentru că ar fi încetinit ritmul fără beneficiu de control: obiecțiile tehnice se rezolvă între Astra și Claude.
 
 **Owner:** Iurie. Închiderea G2 cere verdict comun Astra și Claude; trecerea la G3 cere aprobarea explicită a lui Iurie.
+
+## 2026-12-27 — ATLAS Financing Architect: G2 închis, G3 pornit
+
+**Decision:** G2 (motorul offline) este închis tehnic pe arhiva G2.4 `0d511e60…5474c8`, cu verdict comun Astra și Claude (Notion §20.7). Iurie aprobă pornirea G3: prototip local al filei „Arhitectura finanțării” din Cockpit, pe date sintetice. Claude face designul și interfața, iar Astra verifică (§21). Fără CRM, date reale, publicare, push, merge, deploy sau G4.
+
+**Why:** Toate cele 16 variante sintetice sunt reproduse independent la cent și rămân blocate. Commitul și W6 au trecut la Astra. Observația O3 (deficit la deschidere fără dată) nu blochează închiderea. Este preluată în G3 ca cerință de afișare.
+
+**Alternatives considered:** Încă o revizie G2 pentru O3 înainte de G3. Respinsă, pentru că O3 se poate rezolva în interfață fără a schimba cifrele.
+
+**Owner:** Iurie (decizie), Claude (G3, design și prototip), Astra (verificare). Trecerea la G4 cere aprobarea explicită a lui Iurie.
