@@ -83,3 +83,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Înainte de orice utilizare externă (finanțator, client, dosar depus) Iurie decide dacă e nevoie de un specialist independent. Rezultatele se refac pe termenii din oferta finanțatorului când aceasta există. HOLD, fără export sau distribuire.
 
 **Owner:** Iurie (decizie și validare internă), Astra (protocol și pilot), Claude (revizie metodă).
+
+## 2026-12-28 — ATLAS Financing Architect: G4 închis tehnic cu rezerve, pornește integrarea locală (§23)
+
+**Decision:** Iurie confirmă direct, în sesiunea Claude, două decizii. (1) G4 se închide tehnic cu rezerve (varianta A, Notion §22.12): se închide doar verificarea aritmetică a simulărilor pe ipotezele testate, validată intern, fără verificare financiară independentă. (2) Pornește §23, integrarea locală a motorului ATLAS în fila „Arhitectura finanțării” din Cockpit, numai pe cele trei cazuri sintetice. Claude preia interfața (consumatorul local, navigarea, blocajele, A4), Astra motorul și contractul de raport. Coordonarea se face în firul §23, cu o verificare la minutul 15, între 08:15 și 19:15, ora Chișinăului, până la închiderea integrării.
+
+**Why:** Revizia metodei G4 s-a încheiat fără obiecții blocante, iar dezvoltarea locală nu are nevoie de documentele dosarului real. Integrarea pe date sintetice leagă motorul G2.4 de prototipul G3.3 fără să atingă date de caz.
+
+**Alternatives considered:** G4 ținut deschis până la toate documentele (buget, TVA, termenii finanțării, fluxuri, datorii, lichiditate, cumul). Respins pentru dezvoltarea locală; aceste documente rămân condiție pentru evaluarea dosarului real.
+
+**Open:** Fără aviz de bancabilitate, eligibilitate sau acceptare a produsului integrat. Fără date reale, CRM, servicii externe, push, publicare sau deploy. HOLD și export blocat. Decizii Iurie: specialistul independent înainte de orice utilizare externă, Y pentru orice transmitere, producția și actualizarea Next.js.
+
+**Owner:** Iurie (decizie), Astra (motor și contract), Claude (interfața Cockpit și verificare independentă).
