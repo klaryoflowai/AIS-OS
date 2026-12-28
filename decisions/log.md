@@ -71,3 +71,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Alternatives considered:** Claude ca al treilea calcul independent pe dosar. Respins, pentru că ar fi extins accesul la date fără un câștig de independență: același tip de control, tot AI.
 
 **Owner:** Iurie (decizie, desemnarea specialistului financiar, Y pentru orice transmitere externă), Astra (pilot), Claude (revizie metodă).
+
+## 2026-12-28 — ATLAS Financing Architect: G4, validare internă și convenția de rambursare
+
+**Decision:** (A) Validarea umană G4.3 o face Iurie, intern. Protocolul o numește „validare internă”, iar fiecare concluzie G4 poartă mențiunea „fără verificare financiară independentă”. (B) Convenția de rambursare din simulare (tranșe egale de principal, cu dobânda integrală pe fiecare interval) se fixează în protocol înaintea rulărilor următoare și se marchează drept convenție de simulare, nu drept structura creditului (Notion §22.8).
+
+**Why:** Revizia Claude (§22.7) a arătat că, dacă evaluatorul e chiar cel care conduce proiectul, controlul uman nu e independent, deci trebuie numit corect. Convenția a fost aleasă după un test sintetic eșuat (plăți totale egale pot lăsa dobândă neacoperită la intervale inegale), deci trebuie fixată înainte de rulări, nu după.
+
+**Alternatives considered:** Un specialist financiar independent pentru G4.3. Amânat: validarea internă ajunge pentru simulare și uz propriu.
+
+**Open:** Înainte de orice utilizare externă (finanțator, client, dosar depus) Iurie decide dacă e nevoie de un specialist independent. Rezultatele se refac pe termenii din oferta finanțatorului când aceasta există. HOLD, fără export sau distribuire.
+
+**Owner:** Iurie (decizie și validare internă), Astra (protocol și pilot), Claude (revizie metodă).
