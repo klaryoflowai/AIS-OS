@@ -191,3 +191,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Astra verifică C5 pe calculatorul lui Iurie. Iurie adaugă folderul mutat în aplicația Claude (Settings → Claude Code → Remote Control). Datele dosarului nu intră în Notion, Git sau simulator; HOLD până la specialistul independent. Upgrade-ul Next.js rămâne decizia lui Iurie.
 
 **Owner:** Iurie (decizie, conectarea folderului), Astra (contract v2, mutarea dosarului, verificarea C5), Claude (implementare, verificare, citirea dosarului).
+
+## 2026-12-28 — ATLAS Financing Architect: lotul 24-R1 citit și evaluat
+
+**Decision:** Iurie a conectat folderul review-24-r1 și a cerut citirea și evaluarea documentelor, exclusiv în citire. Claude a verificat accesul (cod de control LECTURA-24-R1, inventar complet, amprente SHA-256 conforme) și a predat evaluarea completă doar în sesiunea privată cu Iurie. Pentru conectare au fost șterse, cu acordul lui Iurie, cele trei sarcini programate oprite (G3, G4, §23).
+
+**Why:** Cazul trebuie evaluat înaintea oricărei structuri de finanțare: istoric, buget, TVA, aport, grant, credit, punte, calendar.
+
+**Alternatives considered:** Rularea simulatorului pe datele cazului. Respinsă: nota lotului interzice conectarea la motor, iar bugetul, aportul și oferta de credit nu sunt confirmate.
+
+**Open:** Concluzia, fără cifre de caz: nu se poate încă propune o structură de finanțare. Lipsesc oferta de credit, dovada aportului, devizele și explicațiile contabilului. Reperul de buget din documentele pentru client trebuie revăzut înainte de trimiterea ofertei (decizia lui Iurie). Notion conține doar confirmarea citirii și starea. HOLD până la specialistul independent.
+
+**Owner:** Iurie (decizii, contactul cu clientul și banca), Claude (evaluare, întrebări), Astra (coordonare).
