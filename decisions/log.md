@@ -167,3 +167,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Rămân valabile: datele reale nu intră în Notion; un folder per client, fără amestec între clienți; fișierele temporare se șterg la sfârșitul cazului; fără publicare, deploy sau executare de finanțări; Y explicit pentru orice transmitere externă; rezultatele rămân HOLD până la specialistul independent. Garanții și alte persoane din documente nu sunt parte la acordul clienților: riscul îl asumă Iurie.
 
 **Owner:** Iurie (decizie), Astra și Claude (aplicare).
+
+## 2026-12-28 — ATLAS Financing Architect: macheta §24 v1 aprobată
+
+**Decision:** Iurie aprobă direct, în sesiunea Claude, macheta statică §24 v1 (`macheta-24-v1.html`, SHA-256 ab889e2e…0489f): grant ales sub plafon, cu glisor și sumă exactă, puntea reglată separat, deficitul permanent și partea temporar neacoperită afișate distinct, aportul și creditul fixe. Implementarea pornește după contractul v2 al motorului de la Astra.
+
+**Why:** Iurie vrea să poată explora structuri cu grant redus și punte parțială, cu efectul vizibil imediat.
+
+**Alternatives considered:** Extensia direct pe C4.1, fără machetă și contract nou. Respinsă la închiderea §23.
+
+**Open:** Contractul v2 (câmpurile cererii, regulile de cumul și eligibilitate la grant redus, maximul punții, codurile de blocaj) îl dă Astra. Totul pe cazuri sintetice până la verificarea de către specialist, HOLD.
+
+**Owner:** Iurie (decizie), Astra (contract v2), Claude (implementare, verificare).
