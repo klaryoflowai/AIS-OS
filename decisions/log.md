@@ -119,3 +119,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Candidatul 3 rămâne neschimbat pentru Full și Alternative până la observațiile de interfață. Simulatorul cere un contract nou de la motor, deci Astra îi stabilește regulile înaintea oricărui cod. Timpii operatorului din §8 rămân nemăsurați. HOLD, fără publicare, export sau producție.
 
 **Owner:** Iurie (decizie), Astra (proba ghidată, reguli de calcul), Claude (propunerile de interfață și simulator).
+
+## 2026-12-28 — ATLAS Financing Architect: macheta v1 aprobată, pornește candidatul 4 local (§23.12–23.14)
+
+**Decision:** Iurie confirmă direct, în sesiunea Claude, macheta statică v1 (Quick, Full, Simulator pe H-B sintetic) și îmbunătățirile din review-ul Astra: titlul Full reformulat, pasul următor din Quick reformulat, încasarea grantului în luna 6 marcată ipoteză, costul punții vizibil pe telefon. Claude implementează local candidatul 4, separat de candidatul 3. Astra implementează simultan simularea în motor, printr-o comandă separată cu cerere JSON pe stdin.
+
+**Why:** Iurie a văzut macheta și vrea ecranele cu verdictul în prim-plan, indicatorii explicați în română și simulatorul cu puntea pe calendar separat.
+
+**Alternatives considered:** Păstrarea candidatului 3 ca interfață finală. Respins: Iurie a cerut prezentarea mai clară și simulatorul.
+
+**Open:** Contractul de ieșire al simulării îl predă Astra. Candidatul 3 rămâne salvat neschimbat. Grantul sub plafon și puntea parțială rămân extensii viitoare. Totul local, HOLD, fără push în SOIA sau ATLAS, publicare, date reale, deploy sau A4 pentru simulări.
+
+**Owner:** Iurie (decizie), Astra (motorul de simulare și contractul), Claude (candidatul 4 și verificarea).
