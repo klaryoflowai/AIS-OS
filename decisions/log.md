@@ -131,3 +131,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Contractul de ieșire al simulării îl predă Astra. Candidatul 3 rămâne salvat neschimbat. Grantul sub plafon și puntea parțială rămân extensii viitoare. Totul local, HOLD, fără push în SOIA sau ATLAS, publicare, date reale, deploy sau A4 pentru simulări.
 
 **Owner:** Iurie (decizie), Astra (motorul de simulare și contractul), Claude (candidatul 4 și verificarea).
+
+## 2026-12-28 — ATLAS Financing Architect: date financiare reale permise, cu reguli de lucru (§23)
+
+**Decision:** Iurie permite direct, în sesiunea Claude, ca Claude și Astra să citească date financiare reale ale firmelor (bilanț, credite, facturi). Până acum lucram doar pe cazuri sintetice. Trei reguli de lucru aprobate: (1) minimizare: citim doar ce trebuie pentru calcul, iar numele persoanelor, semnăturile, CNP-urile și datele garanților persoane fizice se elimină înainte; (2) canal: datele reale nu intră în Notion, Astra le citește local, Claude dintr-un folder de pe calculatorul lui Iurie conectat la sesiune cu aprobarea lui; (3) separare și curățare: un folder per client, fișierele temporare se șterg la sfârșitul lucrului pe caz.
+
+**Why:** Clienții au semnat un acord care permite prelucrarea datelor cu instrumente AI. Iurie vrea să folosească Cockpit-ul pe cazuri reale, deocamdată local.
+
+**Alternatives considered:** Date reale doar pe calculatorul lui Iurie, fără ca agenții să le citească. Date anonimizate. Date reale și prin cloud și Notion. Primele două au rămas posibile; a treia a fost respinsă pentru moment.
+
+**Open:** Rămân valabile: datele unui client nu se folosesc în contextul altui client; fără publicare, deploy sau executare de finanțări; orice transmitere externă cere Y explicit de la Iurie. Rezultatele pe date reale rămân HOLD până la verificarea de către un specialist independent. De verificat ca acordul clienților să acopere și furnizorii AI (Anthropic, OpenAI). Producția și upgrade-ul Next.js rămân decizii deschise.
+
+**Owner:** Iurie (decizie, aprobarea conectării folderelor), Astra (lucru local), Claude (citire prin folderul conectat, verificare).
