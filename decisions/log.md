@@ -95,3 +95,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Fără aviz de bancabilitate, eligibilitate sau acceptare a produsului integrat. Fără date reale, CRM, servicii externe, push, publicare sau deploy. HOLD și export blocat. Decizii Iurie: specialistul independent înainte de orice utilizare externă, Y pentru orice transmitere, producția și actualizarea Next.js.
 
 **Owner:** Iurie (decizie), Astra (motor și contract), Claude (interfața Cockpit și verificare independentă).
+
+## 2026-12-28 — ATLAS Financing Architect: Iurie este operatorul probei umane §8 (§23)
+
+**Decision:** Iurie confirmă direct, în sesiunea Claude, că el va folosi fila „Arhitectura finanțării”, deci el este operatorul probei umane din §8. Proba are 18 rulări (Notion §23.7 și §23.8): H-B Quick, H-B Full și S-02 Quick, câte 3, cu și fără reutilizarea catalogului, plus verificarea fără cronometru că S-02 nu oferă Full. Rulează local, pe calculatorul lui, pe candidatul predării Claude 3 și pe motorul real din ATLAS-local-1. Pregătirea tehnică (descărcare, patch, pornirea serverului local) o poate face Astra. Rulările cronometrate le face numai Iurie.
+
+**Why:** Timpul operatorului din §8 trebuie măsurat de omul care va folosi fila. Rulările automate măsoară doar redarea. Full există numai pentru H-B, deci 18 rulări acoperă tot catalogul.
+
+**Alternatives considered:** Un analist ca operator, sau Iurie plus un al doilea utilizator. Nu acum: Iurie e utilizatorul real. Rămâne o rezervă: Iurie cunoaște deja designul, deci timpii pot ieși mai buni decât la un utilizator nou.
+
+**Open:** Rezultatele (mediana și maximul față de ținta de 1–3 minute, corecțiile, erorile materiale) se consemnează în §23. Oprire la prima eroare materială. Fără telemetrie, distribuire, producție sau upgrade Next.js. HOLD.
+
+**Owner:** Iurie (operator), Astra (pregătirea locală), Claude (calculul rezultatelor și verificarea).
