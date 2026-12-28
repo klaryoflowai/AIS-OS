@@ -155,3 +155,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Producția, Y pentru transmiteri, specialistul independent și upgrade-ul Next.js rămân decizii ale lui Iurie. Bilanțul clientului se poate citi ca atare, fiind public (decizia Iurie); pentru contractele de credit și facturi rămâne regula de minimizare până la o nouă decizie.
 
 **Owner:** Iurie (decizie), Astra (contract v2, reguli), Claude (machetă, interfață, verificare).
+
+## 2026-12-28 — ATLAS Financing Architect: documentele clientului se citesc integral
+
+**Decision:** Iurie decide direct, în sesiunea Claude, că documentele clienților (bilanț, contracte de credit, facturi) se citesc așa cum sunt, fără eliminarea prealabilă a datelor persoanelor. Înlocuiește regula de minimizare din decizia de mai sus.
+
+**Why:** Acordul semnat de clienți acoperă prelucrarea. Bilanțul e public. Iurie nu vrea pasul de curățare manuală.
+
+**Alternatives considered:** Acoperirea doar a datelor persoanelor fizice (garanți, administratori, PFA) din contractele de credit și facturi. Respinsă de Iurie.
+
+**Open:** Rămân valabile: datele reale nu intră în Notion; un folder per client, fără amestec între clienți; fișierele temporare se șterg la sfârșitul cazului; fără publicare, deploy sau executare de finanțări; Y explicit pentru orice transmitere externă; rezultatele rămân HOLD până la specialistul independent. Garanții și alte persoane din documente nu sunt parte la acordul clienților: riscul îl asumă Iurie.
+
+**Owner:** Iurie (decizie), Astra și Claude (aplicare).
