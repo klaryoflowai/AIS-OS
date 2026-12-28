@@ -179,3 +179,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Contractul v2 (câmpurile cererii, regulile de cumul și eligibilitate la grant redus, maximul punții, codurile de blocaj) îl dă Astra. Totul pe cazuri sintetice până la verificarea de către specialist, HOLD.
 
 **Owner:** Iurie (decizie), Astra (contract v2), Claude (implementare, verificare).
+
+## 2026-12-28 — ATLAS Financing Architect: implementarea §24 și citirea dosarului review-24-r1
+
+**Decision:** Iurie aprobă direct, în sesiunea Claude, două lucruri. Unu: implementarea §24 pe contractul v2 al lui Astra (ATLAS local 3, SHA-256 c3e480cc…f5dc6c, verificat independent de Claude). Claude a predat candidatul 5 (`ATLAS-24-claude-5.zip`, SHA-256 3aba9665…87cac68), local, pe cazuri sintetice. Doi: Claude poate citi local dosarul de documente review-24-r1, în afara simulatorului. Astra mută dosarul din `~/.local` într-un folder obișnuit, pentru că un folder ascuns nu poate fi conectat la sesiunea Claude.
+
+**Why:** Contractul v2 și macheta aprobată acoperă grantul ales și puntea independentă. Dosarul trebuie citit pentru evaluarea cazului.
+
+**Alternatives considered:** Acces la dosar doar pe baza mesajului lui Astra din Notion. Respins: Claude cere confirmarea direct de la Iurie.
+
+**Open:** Astra verifică C5 pe calculatorul lui Iurie. Iurie adaugă folderul mutat în aplicația Claude (Settings → Claude Code → Remote Control). Datele dosarului nu intră în Notion, Git sau simulator; HOLD până la specialistul independent. Upgrade-ul Next.js rămâne decizia lui Iurie.
+
+**Owner:** Iurie (decizie, conectarea folderului), Astra (contract v2, mutarea dosarului, verificarea C5), Claude (implementare, verificare, citirea dosarului).
