@@ -107,3 +107,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Rezultatele (mediana și maximul față de ținta de 1–3 minute, corecțiile, erorile materiale) se consemnează în §23. Oprire la prima eroare materială. Fără telemetrie, distribuire, producție sau upgrade Next.js. HOLD.
 
 **Owner:** Iurie (operator), Astra (pregătirea locală), Claude (calculul rezultatelor și verificarea).
+
+## 2026-12-28 — ATLAS Financing Architect: proba §8 simplificată, propuneri de interfață și simulator (§23)
+
+**Decision:** Iurie aprobă direct, în sesiunea Claude, tot ce a cerut Astra în §23.9 și §23.10. (1) Proba umană §8 se simplifică: nu se mai fac cele 18 rulări cronometrate și nu se mai completează tabelul. Iurie parcurge cu Astra H-B Quick, H-B Full și Alternative pe S-02. Înlocuiește decizia de mai sus despre cele 18 rulări. (2) Claude propune în firul §23, numai ca text și fără cod, o rafinare a interfeței Quick (verdict, motiv și acțiunea următoare în prim-plan, simplitate de tip Apple) și un simulator deschis din Quick: reglarea structurii permanente și puntea afișată separat, pe calendar. Astra preia regulile de calcul și verificările.
+
+**Why:** Iurie confirmă că Quick e clar. Productivitatea se măsoară mai târziu, cu utilizatori operaționali, nu cu cel care cunoaște deja designul.
+
+**Alternatives considered:** Cele 18 rulări cronometrate cu Iurie ca operator. Amânate.
+
+**Open:** Candidatul 3 rămâne neschimbat pentru Full și Alternative până la observațiile de interfață. Simulatorul cere un contract nou de la motor, deci Astra îi stabilește regulile înaintea oricărui cod. Timpii operatorului din §8 rămân nemăsurați. HOLD, fără publicare, export sau producție.
+
+**Owner:** Iurie (decizie), Astra (proba ghidată, reguli de calcul), Claude (propunerile de interfață și simulator).
