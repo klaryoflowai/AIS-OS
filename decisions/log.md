@@ -143,3 +143,15 @@ Keep it terse. Future-you will thank present-you for capturing the *why*, not ju
 **Open:** Rămân valabile: datele unui client nu se folosesc în contextul altui client; fără publicare, deploy sau executare de finanțări; orice transmitere externă cere Y explicit de la Iurie. Rezultatele pe date reale rămân HOLD până la verificarea de către un specialist independent. De verificat ca acordul clienților să acopere și furnizorii AI (Anthropic, OpenAI). Producția și upgrade-ul Next.js rămân decizii deschise.
 
 **Owner:** Iurie (decizie, aprobarea conectării folderelor), Astra (lucru local), Claude (citire prin folderul conectat, verificare).
+
+## 2026-12-28 — ATLAS Financing Architect: §23 închis cu C4.1, pornește §24
+
+**Decision:** Iurie închide direct, în sesiunea Claude, §23 cu candidatul 4.1 (`ATLAS-23-claude-4.1.zip`, SHA-256 a8899eeb…3556), verificat de Astra și Claude cu motorul real ATLAS local 2. Pornește §24: grant ales sub plafon și punte reglată independent. Astra scrie contractul v2 și regulile, Claude face macheta pentru Iurie, apoi implementarea după acordul lui. Verificarea orară a §23 e oprită.
+
+**Why:** C4.1 e o bază stabilă și verificată. Extensia schimbă regulile de calcul (cumul, eligibilitate, lichiditate), deci merită contract și verificare proprii, nu o modificare pe baza abia închisă.
+
+**Alternatives considered:** Extensia direct pe C4.1, cu §23 deschis. Respinsă: verificare mai grea, fără bază de comparație.
+
+**Open:** Producția, Y pentru transmiteri, specialistul independent și upgrade-ul Next.js rămân decizii ale lui Iurie. Bilanțul clientului se poate citi ca atare, fiind public (decizia Iurie); pentru contractele de credit și facturi rămâne regula de minimizare până la o nouă decizie.
+
+**Owner:** Iurie (decizie), Astra (contract v2, reguli), Claude (machetă, interfață, verificare).
